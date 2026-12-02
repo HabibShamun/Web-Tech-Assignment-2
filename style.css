@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+
+.card {
+    width: 420px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #dfe6f0;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+
+.card-header {
+    background-color: #1e3c72;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px 25px;
+}
+
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    object-fit: cover;
+    margin-bottom: 15px;
+    background-color: #cfd8e6;
+}
+
+.name {
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 15px;
+    color: #ffd166;
+}
+
+
+.section {
+    padding: 20px 25px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.section h2 {
+    font-size: 18px;
+    color: #1e3c72;
+    margin-bottom: 12px;
+    padding-left: 10px;
+    border-left: 4px solid #ffd166;
+}
+
+.intro {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+
+.edu-item {
+    background-color: #f4f7fb;
+    border: 1px solid #e1e8f2;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+}
+
+.edu-item h3 {
+    font-size: 15px;
+    color: #333333;
+    margin-bottom: 3px;
+}
+
+.edu-item p {
+    font-size: 13px;
+    color: #666666;
+}
+
+.year {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #ffffff;
+    background-color: #2a5298;
+    padding: 2px 10px;
+    border-radius: 12px;
+}
+
+
+.contact p {
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 8px;
+}
+
+.label {
+    font-weight: bold;
+    color: #1e3c72;
+    display: inline-block;
+    width: 75px;
+}
+
+
+.card-footer {
+    background-color: #f4f7fb;
+    text-align: center;
+    padding: 12px;
+    height: 45px;
+}
+
+.card-footer p {
+    font-size: 12px;
+    color: #888888;
+}
